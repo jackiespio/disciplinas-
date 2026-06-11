@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Curso Técnico em Informática</title>
+</head>
+<body>
+
+    <h1>Curso Técnico em Informática</h1>
+
+    <hr>
+
+    <h2>Grade Curricular Estudada</h2>
+
+    <ul>
+        <li>Lógica de Programação</li>
+        <li>Algoritmos</li>
+        <li>JavaScript</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Banco de Dados</li>
+        <li>Manutenção de Computadores</li>
+        <li>Sistemas Operacionais</li>
+        <li>Redes de Computadores</li>
+    </ul>
+
+    <h2>Resumo sobre o Curso</h2>
+
+    <p>
+        Quando iniciei o curso Técnico em Informática, esperava aprender como os
+        computadores funcionam, como desenvolver programas e criar sites.
+        Também tinha interesse em aprender sobre manutenção de computadores,
+        banco de dados e redes.
+    </p>
+
+    <p>
+        Ao longo do curso, consegui adquirir conhecimentos importantes nessas
+        áreas e compreender melhor o funcionamento dos sistemas computacionais.
+        Minhas expectativas foram alcançadas, pois aprendi conceitos de
+        programação, desenvolvimento web e manutenção de computadores.
+    </p>
+
+    <p>
+        Pretendo utilizar os conhecimentos adquiridos para meu crescimento
+        profissional e considero a possibilidade de atuar na área de tecnologia
+        futuramente, aproveitando as habilidades desenvolvidas durante o curso.
+    </p>
+
+</body>
+</html>
